@@ -1,0 +1,58 @@
+<DOCTYPE html>
+    <html>
+        <head>
+           <title>Forms</title>
+        </head>
+        <body>
+            <h1>Doctor Appointment Form</h1>
+            <p>In order to schedule a doctor appointment, please fill out the following form:</p>
+            <hr>
+            
+            <form>
+                <fieldset>
+                    <legend>Personal Information/details </legend>
+                    <label>Name</label><br>
+                    <input type="text" id="name" placeholder="Enter your full name"><br><br>
+                    <label>Patient ID</label>
+                    <input type="password" id="pid" placeholder="Enter your secret patient ID"><br><br>
+                    <label>Date of Birth (DOB)</label>
+                    <input type="date" id="dob"><br>
+                    
+                    </label>
+
+
+                </fieldset>
+                <legend>Your visit</legend>
+                <label>Choose Your Doctor</label>
+                <select id = "doctor">
+                    <option value = "">--Select Doctor--</option>
+                    <option value = "DR. Ray">DR. Ray - General Practitioner</option>
+                    <option value = "DR. Smith">DR. Smith - Specialist</option>
+                    <option value = "DR. Johnson">DR. Johnson - Psychiatrist</option>
+                    <option value = "DR. Desmond">DR. Desmond - Cardiologist</option>
+                </select><br><br>
+                <label> Why are you visiting? </label><br>
+                <input type="radio" name="reason" value = checkup> Checkup<br>
+                <input type = "radio" name=" reason" value = Mental Health issues> Mental Health Issues<br>
+                <input type ="radio" name="reason" value = "Cardiac Issues"> Cardiac Issues<br>
+                <input type = "radio" name="reason" value = "General flu(fluenza) and other illnesses"> General flu(fluenza) and other illnesses<br><br>
+                <fieldset><br><br>
+                    <label>Any notes for the doctor:</label><br>
+                    <textarea rows = "3" cols = "35" placeholder = "E.g I need a checkup as I am not feeling well"></textarea><br>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Prefered visit Date</legend>
+                    <input type="checkbox" value = "Monday" name = "Mon"> Monday<br>
+                    <input type="checkbox" value = "Tuesday" name = "Tue"> Tuesday<br>
+                    <input type="checkbox" value = "Wednesday" name = "Wed"> Wednesday<br>
+                    <input type="checkbox" value = "Thursday" name = "Thu"> Thursday<br>
+
+                    <input type = "submit" value = "Book my appointment">
+                </fieldset>
+
+            </form>
+
+        </body>
+    </html>
